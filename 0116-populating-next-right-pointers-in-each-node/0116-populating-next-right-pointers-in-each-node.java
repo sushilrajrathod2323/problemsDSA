@@ -47,7 +47,7 @@ class Solution {
                 if(i!=n-1)
                     arr[i].next=arr[i+1];
                 else
-                    arr[i]=null;
+                    arr[i].next=null;
             }
         }
 
